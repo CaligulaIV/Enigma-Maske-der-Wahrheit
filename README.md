@@ -9,4 +9,6 @@ Eine Seite mit
 
 Seite: https://caligulaiv.github.io/Enigma-Maske-der-Wahrheit/
 
+Regel-Wiki zu Buch 1 (englisch, mit Suche): https://caligulaiv.github.io/Enigma-Maske-der-Wahrheit/wiki/
+
 Gespeichert wird im jeweiligen Browser. Mit „Sichern“ und „Laden“ lässt sich der Stand auf ein anderes Gerät übertragen.
