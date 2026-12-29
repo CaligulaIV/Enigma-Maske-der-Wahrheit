@@ -1,14 +1,15 @@
-# The Mask of Truth – Werkzeuge für das Enigma
+# The Mask of Truth
 
-Online-Werkzeuge zum Pen&Paper-Regelwerk *The Mask of Truth*:
+Website zum Pen-&-Paper-Rollenspiel *The Mask of Truth*: https://caligulaiv.github.io/Enigma-Maske-der-Wahrheit/
 
-Eine Seite mit
-- **Schicksal** – Ja/Nein-Orakel (W100, 7 Wahrscheinlichkeiten), Tarot, Zufallsereignisse, Kampagnenlisten
-- **Generatoren** – Wildnis, Gegner, Sammeln, Siedlungen, Ruinen, NPCs, Loot und mehr
-- gemeinsames Sitzungsprotokoll (Export Word/PDF/Text), Bedienung Deutsch/Englisch
+| Ordner | Inhalt |
+| --- | --- |
+| `/` | Startseite (Deutsch/Englisch) |
+| `wiki/` | Regel-Wiki: ganzer Regeltext von Buch 1, englisch, mit Suche |
+| `tools/` | Enigma-Werkzeuge: Schicksal, Generatoren, Held erschaffen, Sitzungsprotokoll |
+| `heroes/` | 15 fertige Beispielhelden (PDF) |
+| `sheets/` | leere, ausfüllbare Bögen (PDF) |
 
-Seite: https://caligulaiv.github.io/Enigma-Maske-der-Wahrheit/
-
-Regel-Wiki zu Buch 1 (englisch, mit Suche): https://caligulaiv.github.io/Enigma-Maske-der-Wahrheit/wiki/
+Direkte Adressen der Werkzeuge: `tools/#held`, `tools/#brett`, `tools/#fate`, `tools/#encounter` …
 
 Gespeichert wird im jeweiligen Browser. Mit „Sichern“ und „Laden“ lässt sich der Stand auf ein anderes Gerät übertragen.
