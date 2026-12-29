@@ -7,6 +7,7 @@ Website zum Pen-&-Paper-Rollenspiel *The Mask of Truth*: https://caligulaiv.gith
 | `/` | Startseite (Deutsch/Englisch) |
 | `wiki/` | Regel-Wiki: ganzer Regeltext von Buch 1, englisch, mit Suche |
 | `tools/` | Enigma-Werkzeuge: Schicksal, Generatoren, Held erschaffen, Sitzungsprotokoll |
+| `tutorial/` | Tutorial-Dungeon für die erste Sitzung, englisch, nur für das Enigma |
 | `heroes/` | 15 fertige Beispielhelden (PDF) |
 | `sheets/` | leere, ausfüllbare Bögen (PDF) |
 
