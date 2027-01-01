@@ -9,6 +9,7 @@ Website zum Pen-&-Paper-Rollenspiel *The Mask of Truth*: https://caligulaiv.gith
 | `tools/` | Enigma-Werkzeuge: Schicksal, Generatoren, Held erschaffen, Karawane erschaffen, Sitzungsprotokoll |
 | `tutorial/` | Tutorial-Dungeon für die erste Sitzung, englisch, nur für das Enigma |
 | `guide/` | Kurze Anleitung zum Leiten (Deutsch/Englisch) |
+| `adventures/` | Übersicht der fertigen Abenteuer, darin `incident/`, `echo/`, `heroland/` (englisch, nur für das Enigma) |
 | `heroes/` | 15 fertige Beispielhelden (PDF) |
 | `sheets/` | leere, ausfüllbare Bögen (PDF) |
 
